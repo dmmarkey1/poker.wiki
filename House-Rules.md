@@ -10,3 +10,5 @@
       - The table is allowed to discuss the compliment before the vote
       - The complimenter may not comment on the compliment during the table’s discussion; further comment on the compliment during the table’s discussion will result in the complimenter forfeiting 4 big blinds to the target
 - No phones at table; if you need to check your phone, stand up and do it elsewhere
+- You may not buy in for more or less than the given range. Most games we play are $25 buy-in minimum and maximum.
+- Ask David to get you your chips when you buy in; do not get yourself chips
