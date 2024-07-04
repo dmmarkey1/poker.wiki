@@ -1,7 +1,7 @@
 # Work Trip
 From December 7th to December 10th, 2024, we’ll be setting up shop in Las Vegas for our first ever Work Trip.
 
-The Work Trip is about putting in the work to get better at poker as a team. The goal is to improve our poker skills and make some money. Everything we do will be in support of these goals. If you’re looking to do some wild gambling and get drunk, apologies - this isn’t the trip for you.
+The Work Trip is about getting better at poker as a team. The goal is to improve our poker skills and make some money. Everything we do will be in support of these goals. If you’re looking to do some wild gambling and get drunk, apologies - this isn’t the trip for you.
 
 Here are the details:
 1. **Accommodation**: We'll all stay at the same hotel to make coordinating logistics easier and save on Ubers. If you want to share a room and save some money, I’ll book your reservation (or ask someone else to do so). We’ll share rooms with queen beds / sofa beds. That means you’ll likely share a room but not a bed. I’m going to try to get the cost around $125 per person per night (or $375 for the trip), though it may be slightly higher or lower.
