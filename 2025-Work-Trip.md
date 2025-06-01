@@ -8,7 +8,7 @@ Here are the details:
    - We’ll pick somewhere that’s comfortable but not necessarily luxurious; I’m going to try to get us the Renaissance again
    - If you’d like your own private room, message me on the side and we’ll plan to have you book your own room at the same hotel
 2. **Travel**: You’ll book your own flight. To maximize play time, I’d suggest getting in early on Saturday and leaving late on Tuesday.
-   - I'll be flying out of Boston on a 7:00 AM Delta flight on Sat., 10/4 to start playing poker that afternoon. I’ll be flying back to Boston on a 9:50 PM Delta red-eye on Tues., 10/7. (these are the same flights I took last year)
+   - I'll be flying out of Boston on a 8:00 AM JetBlue flight on Sat., 10/4 to start playing poker that afternoon. I’ll be flying back to Boston on a 3:45 PM JetBlue on Tues., 10/7.
 3. **Poker**: We'll be playing No-Limit Texas Hold'em tournaments. Specifically, we’ll be focusing on low-buy daily tournaments at casinos like Horseshoe and South Point.
    - Most tournaments that I plan to play will be $40 to $160 per buy-in; feel free to play higher buy-in tournaments if that’s right for you.
    - I expect to play 2 to 4 buy-ins each day (though you can play as many or few as you like); this includes re-buys.
